@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'native_camera_sound_plus'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.summary          = 'Plays the system camera shutter and video recording sounds.'
   s.homepage         = 'https://github.com/bada-labs/native_camera_sound_plus'
   s.license          = { :file => '../LICENSE' }

@@ -1,3 +1,7 @@
+## 1.0.1
+
+- Android supports API 21 again, the minimum of Flutter 3.27. Apps on that version failed to build because 1.0.0 required API 24.
+
 ## 1.0.0
 
 First release as `native_camera_sound_plus`, the maintained successor of `native_camera_sound` 0.0.4.

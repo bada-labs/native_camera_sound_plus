@@ -2,7 +2,7 @@ name: native_camera_sound_plus
 description: >-
   Plays the system camera shutter and video recording sounds on Android and
   iOS. A maintained successor of native_camera_sound.
-version: 1.0.0
+version: 1.0.1
 repository: https://github.com/bada-labs/native_camera_sound_plus
 issue_tracker: https://github.com/bada-labs/native_camera_sound_plus/issues
 topics:
